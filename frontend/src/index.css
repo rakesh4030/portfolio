@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+@config "../tailwind.config.js";
+
+
+body {
+  @apply bg-primary text-gray-800;
+}

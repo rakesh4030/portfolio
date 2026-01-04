@@ -1,0 +1,44 @@
+[
+    {
+        "_id": "1",
+        "title": "AI Image Generator",
+        "description": "A deep learning powered image generation tool using Stable Diffusion.",
+        "techStack": [
+            "React",
+            "Python",
+            "PyTorch",
+            "FastAPI"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=800&auto=format&fit=crop",
+        "demoLink": "#",
+        "repoLink": "#"
+    },
+    {
+        "_id": "2",
+        "title": "E-Commerce Platform",
+        "description": "Full stack MERN e-commerce solution with Stripe integration.",
+        "techStack": [
+            "MongoDB",
+            "Express",
+            "React",
+            "Node.js"
+        ],
+        "imageUrl": "https://images.unsplash.com/photo-1557821552-17105176677c?q=80&w=800&auto=format&fit=crop",
+        "demoLink": "#",
+        "repoLink": "#"
+    },
+    {
+        "id": "3",
+        "title": "Donation Bridge",
+        "description": "A transparent donation platform bridging the gap between donors and NGOs with real-time tracking.",
+        "techStack": [
+            "React",
+            "Node.js",
+            "MongoDB",
+            "Stripe"
+        ],
+        "imageUrl": "/donation-bridge.png",
+        "demoLink": "#",
+        "repoLink": "https://github.com/rakesh4030/DonationBridge"
+    }
+]
